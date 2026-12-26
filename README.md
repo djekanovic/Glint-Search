@@ -60,7 +60,7 @@ Open it, show it in its folder, copy its path, look at its properties, or move i
 
 ### Dark or light, like your Windows
 
-Glint follows the mode that Windows is in, and so does its icon. What is behind the window shines through, blurred. If you prefer a plain background, switch that off in the settings.
+Glint follows the mode that Windows is in, and so does its icon. When it opens, the icon looks over the search bar, glances left and right, and blinks. What is behind the window shines through, blurred. If you prefer a plain background, switch that off in the settings.
 
 <img src="images/look.jpg" alt="The same search in dark mode over a town at night, and in light mode over a lake" width="100%">
 
