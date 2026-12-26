@@ -11,14 +11,15 @@
 
 <p align="center">
   <b><a href="https://github.com/djekanovic/Glint-Search/releases/latest">Download for Windows 11</a></b>
+  &nbsp;·&nbsp; <a href="https://glint.digitalovic.com">Website</a>
   &nbsp;·&nbsp; <a href="#what-it-does">What it does</a>
   &nbsp;·&nbsp; <a href="#compared-with-windows-explorer">Compared with Explorer</a>
   &nbsp;·&nbsp; <a href="#install">Install</a>
 </p>
 
-<a href="glint-film.mp4?raw=true"><img src="images/film.webp" alt="Short film: Windows is still searching after 22 seconds; the left Ctrl key and Space open Glint, and the file is there while its name is being typed" width="100%"></a>
+<a href="https://glint.digitalovic.com"><img src="images/film.webp" alt="Short film: Windows is still searching after 22 seconds; the left Ctrl key and Space open Glint, and the file is there while its name is being typed" width="100%"></a>
 
-<p align="center"><a href="glint-film.mp4?raw=true">Get the whole film with sound</a> (31 seconds, 9 MB)</p>
+<p align="center"><a href="https://glint.digitalovic.com">Watch the whole film with sound, and try the search</a>, or <a href="glint-film.mp4?raw=true">get the film</a> (31 seconds, 9 MB)</p>
 
 Press the left <kbd>Ctrl</kbd> key and <kbd>Space</kbd>, type a few letters, and the file is there. Glint knows the name of every file and folder on your drives, so there is no waiting while it looks through folders.
 
