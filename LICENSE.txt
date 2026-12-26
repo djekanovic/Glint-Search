@@ -1,0 +1,24 @@
+Glint License
+
+Copyright (c) 2026 djekanovic. All rights reserved, except as stated here.
+
+1. Free to use. You may install and use Glint free of charge, on any number
+   of computers, for personal and for commercial work.
+
+2. Sharing. You may pass on complete, unchanged copies of Glint free of
+   charge, together with this license.
+
+3. Not allowed. You may not sell Glint, or publish changed versions of it,
+   without written permission.
+
+4. Source code. Glint is not open source. This license gives no right to its
+   source code.
+
+5. Libraries. Glint contains open source libraries, a font and icons, which
+   keep their own licenses. They are listed in THIRD-PARTY.txt, which comes
+   with Glint. Nothing in this license limits the rights those licenses give
+   you.
+
+6. No warranty. Glint is provided "as is", without warranty of any kind. To
+   the extent the law allows, the author is not liable for any damage or loss
+   of data that comes from using it.
